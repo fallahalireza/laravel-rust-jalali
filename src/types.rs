@@ -170,6 +170,12 @@ impl Period {
     }
 }
 
+impl fmt::Display for Period {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}y {}m {}d", self.years, self.months, self.days)
+    }
+}
+
 /// A proleptic Gregorian civil date.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]
 pub struct Gregorian {

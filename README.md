@@ -2,15 +2,20 @@
 
 Jalali (Solar Hijri) calendar package for [Laravel Rust](https://laravel.com/rust).
 
+<p dir="rtl"><a href="README.fa.md">مستندات فارسی</a></p>
+
 - **Laravel Rust package:** `Config` section (`JALALI_LOCALE`, `JALALI_DIGITS`), singleton
   `Service`, MiniJinja filters (`jdate`, `jdateJalali`, `jdateFa`), validation rules
   (`JalaliDate`, `JalaliDateTime`, `JalaliFormat`) and embedded `en`/`fa` translations.
 - **Framework-independent core:** conversion, arithmetic, formatting, parsing and
-  timezone-aware `DateTime` for Jalali years `-61` through `3177`.
-- **Jiff interoperability:** conversions with `laravel::time::civil::Date`,
-  `laravel::time::Timestamp` and `ZonedDateTime` timestamps.
-- **Spec driven:** passes every vector in the shared `spec/conformance/v1/` suite, the
-  Tehran DST checks and the full 1,183,020-day round-trip.
+  timezone-aware `DateTime` for Jalali years `-61` through `3177` (3,239 years, 1,183,020
+  days, Borkowski algorithm).
+- **Jiff interoperability:** conversions with `laravel::time::civil::Date` and
+  `laravel::time::Timestamp`.
+- **Spec driven:** passes every vector in the shared `spec/conformance/v1/` suite (15,193
+  vectors), the Tehran DST checks and the full 1,183,020-day round-trip; verified against
+  `jalaali-js` for all 3,239 years and day-by-day against `morilog/jalali` and
+  `hekmatinasser/verta` for 166,550 days with 0 mismatches.
 
 Requires Rust 1.99+ and Laravel Rust `laravel-rust >=0.7.0, <1.0`.
 
@@ -29,7 +34,7 @@ use laravel_rust_jalali::service_provider;
 Application::configure()
     .with_providers(|providers| {
         providers.add(service_provider());
-    })
+    });
 ```
 
 ### Configuration
@@ -72,6 +77,7 @@ async fn show(service: Inject<Service>) -> String {
 
 - `format_date(Date, pattern)` — formats with the configured locale and digits.
 - `format_datetime(&DateTime, pattern)` — formats a date-time.
+- `format_datetime_with(&DateTime, pattern, Locale, Digits)` — explicit locale/digits.
 - `locale()` and `digits()` — the resolved settings.
 
 Core types can be used without a Laravel application:
@@ -125,18 +131,28 @@ let timestamp = date_time.to_jiff_timestamp().unwrap();
 
 ## Documentation
 
+- [فارسی](README.fa.md)
+- [Documentation index](docs/_index.md)
 - [Introduction](docs/introduction.md)
 - [Installation and setup](docs/installation-and-setup.md)
 - [Usage](docs/usage.md)
+- [Laravel integration](docs/laravel-integration.md)
+- [Formatting and parsing](docs/formatting-and-parsing.md)
+- [Arithmetic and timezones](docs/arithmetic-and-timezones.md)
+- [Correctness](docs/correctness.md)
+- [Benchmarks](docs/benchmarks.md)
+- [API reference](docs/api-reference.md)
 - [Testing](docs/testing.md)
 - [Releasing](docs/releasing.md)
+- [Specification](spec/SPEC.md)
 
 ## Testing
 
 ```sh
 cargo fmt --check
 cargo test
-cargo doc --no-deps
+RUSTDOCFLAGS="-D warnings" cargo doc --no-deps
+cargo run --release --example benchmark
 ```
 
 ## Changelog

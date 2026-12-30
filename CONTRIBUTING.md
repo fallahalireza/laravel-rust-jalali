@@ -29,6 +29,7 @@ cargo doc --no-deps
 - **Laravel Rust layer:** keep the integration idiomatic and aligned with
   `spatie/package-template-laravel-rust`.
 - **Documentation:** public items must be documented (`missing_docs` is enabled).
+- **Guides:** update the relevant page in `docs/` when behaviour or public APIs change.
 - **Backwards compatibility:** follow SemVer.
 
 ## Commit messages

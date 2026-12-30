@@ -1,9 +1,9 @@
 # Jalali Core Specification — Version 1
 
 This document is the normative specification of the Jalali core: a language-agnostic
-Solar Hijri (Jalali) calendar engine. The PHP package in this repository is the reference
-implementation; the `go/` module and the `rust/` crate (`shamsi`) are ports that pass the
-shared conformance vectors in `spec/conformance/v1/`.
+Solar Hijri (Jalali) calendar engine. The PHP package is the reference implementation;
+the Go module and the Rust crate are independent ports that all pass the shared
+conformance vectors in `spec/conformance/v1/`.
 
 ## 1. Conformance
 
@@ -338,10 +338,12 @@ All files are JSON under `spec/`:
   the error codes above).
 - `spec/conformance/v1/errors.json` — `{kind, args, error}` constructor/operation cases.
 
-A conforming implementation must pass every vector. The PHP reference runs them in
-`tests/Conformance/ConformanceTest.php`. The PHP test-suite additionally performs
-differential checks against ICU's Persian calendar (every day from 1300 to 1500) and
-against two established PHP libraries (`morilog/jalali`, `hekmatinasser/verta`, 1390–1450).
+A conforming implementation must pass every vector. Equivalent test locations are:
+`tests/Conformance/ConformanceTest.php` (PHP), `conformance_test.go` (Go) and
+`tests/conformance.rs` (Rust). The shared suite is complemented by Tehran DST and
+full-range round-trip tests; see `docs/correctness.md` in each repository for the
+complete verification report, including differential checks against ICU's Persian
+calendar, `jalaali-js`, `morilog/jalali` and `hekmatinasser/verta`.
 
 ## 8. Versioning
 
