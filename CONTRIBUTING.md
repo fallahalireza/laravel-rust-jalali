@@ -5,7 +5,7 @@ Thanks for considering a contribution! Please open an issue first for significan
 ## Development setup
 
 ```bash
-git clone https://github.com/alirezafallah/laravel-rust-jalali.git
+git clone https://github.com/fallahalireza/laravel-rust-jalali.git
 cd laravel-rust-jalali
 cargo test
 ```
@@ -24,8 +24,8 @@ cargo doc --no-deps
 
 - **Calendar core:** any conversion, leap-year or formatting change requires updating
   `spec/SPEC.md` and the shared conformance vectors in `spec/conformance/v1/`.
-- **Spec sync:** `spec/` is shared with `alirezafallah/laravel-php-jalali` and
-  `alirezafallah/laravel-go-jalali`; keep all three in sync.
+- **Spec sync:** `spec/` is shared with `fallahalireza/laravel-php-jalali` and
+  `fallahalireza/laravel-go-jalali`; keep all three in sync.
 - **Laravel Rust layer:** keep the integration idiomatic and aligned with
   `spatie/package-template-laravel-rust`.
 - **Documentation:** public items must be documented (`missing_docs` is enabled).

@@ -6,10 +6,10 @@ rust-version = "1.99"
 authors = ["Alireza Fallah <70032867+fallahalireza@users.noreply.github.com>"]
 description = "Jalali (Solar Hijri) calendar package for Laravel Rust"
 license = "MIT"
-repository = "https://github.com/alirezafallah/laravel-rust-jalali"
-documentation = "https://github.com/alirezafallah/laravel-rust-jalali/tree/main/docs"
+repository = "https://github.com/fallahalireza/laravel-rust-jalali"
+documentation = "https://github.com/fallahalireza/laravel-rust-jalali/tree/main/docs"
 readme = "README.md"
-keywords = ["alirezafallah", "laravel", "jalali", "shamsi", "calendar"]
+keywords = ["fallahalireza", "laravel", "jalali", "shamsi", "calendar"]
 categories = ["date-and-time"]
 include = [
     "/src/",

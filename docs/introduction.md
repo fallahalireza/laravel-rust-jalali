@@ -56,8 +56,8 @@ are shared with the PHP and Go sibling packages.
 
 | Language | Repository | Package |
 |---|---|---|
-| PHP / Laravel PHP | `alirezafallah/laravel-php-jalali` | `alirezafallah/laravel-php-jalali` |
-| Go / Laravel Go | `alirezafallah/laravel-go-jalali` | `github.com/alirezafallah/laravel-go-jalali` |
-| Rust / Laravel Rust | `alirezafallah/laravel-rust-jalali` | crate `laravel-rust-jalali` |
+| PHP / Laravel PHP | `fallahalireza/laravel-php-jalali` | `fallahalireza/laravel-php-jalali` |
+| Go / Laravel Go | `fallahalireza/laravel-go-jalali` | `github.com/fallahalireza/laravel-go-jalali` |
+| Rust / Laravel Rust | `fallahalireza/laravel-rust-jalali` | crate `laravel-rust-jalali` |
 
 Next: [Installation and setup](installation-and-setup.md).

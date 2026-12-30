@@ -40,7 +40,7 @@ The PHP sibling package was separately benchmarked against `morilog/jalali` 3.5.
 `hekmatinasser/verta` 9.3 under production-like opcache settings. In short, with opcache
 on and JIT off, PHP's core operations were 1.9x–18.7x faster than Verta and 3.8x–134x
 faster than Morilog; all outputs matched hashes for every operation. See
-`docs/benchmarks.md` in `alirezafallah/laravel-php-jalali` for the full tables and notes
+`docs/benchmarks.md` in `fallahalireza/laravel-php-jalali` for the full tables and notes
 (including a known Morilog `addMonths` month-end discrepancy).
 
 ## Reproduce the Rust benchmark
