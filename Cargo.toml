@@ -1,0 +1,50 @@
+[package]
+name = "laravel-rust-jalali"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+authors = ["Alireza Fallah <70032867+fallahalireza@users.noreply.github.com>"]
+description = "Jalali (Solar Hijri) calendar package for Laravel Rust"
+license = "MIT"
+repository = "https://github.com/alirezafallah/laravel-rust-jalali"
+documentation = "https://github.com/alirezafallah/laravel-rust-jalali/tree/main/docs"
+readme = "README.md"
+keywords = ["alirezafallah", "laravel", "jalali", "shamsi", "calendar"]
+categories = ["date-and-time"]
+include = [
+    "/src/",
+    "/tests/",
+    "/lang/",
+    "/spec/",
+    "/build.rs",
+    "/docs/",
+    "/README.md",
+    "/LICENSE.md",
+    "/CHANGELOG.md",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/Cargo.lock",
+]
+
+[lib]
+name = "laravel_rust_jalali"
+
+[dependencies]
+laravel = { package = "laravel-rust", version = ">=0.7.0, <1.0", default-features = false, features = ["minijinja"] }
+spatie-laravel-package-tools = ">=0.1.11, <1.0"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+chrono-tz = "0.10"
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+
+[profile.release]
+lto = "thin"
+strip = true

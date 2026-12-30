@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a problem with laravel-rust-jalali
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear description of the bug and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: package-version
+    attributes:
+      label: Package version
+      placeholder: e.g. 0.1.0
+  - type: input
+    id: laravel-version
+    attributes:
+      label: laravel-rust / Rust version
+      placeholder: e.g. laravel-rust 0.7.0, Rust 1.99.0
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Code or steps to reproduce the problem.
+    validations:
+      required: true

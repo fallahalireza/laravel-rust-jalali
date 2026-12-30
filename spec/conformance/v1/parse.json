@@ -1,0 +1,693 @@
+{
+    "version": 1,
+    "cases": [
+        {
+            "kind": "date",
+            "input": "1403-01-01",
+            "pattern": null,
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "date",
+            "input": "1403/1/1",
+            "pattern": null,
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "date",
+            "input": "1403.01.01",
+            "pattern": null,
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "date",
+            "input": " 1403-12-30 ",
+            "pattern": null,
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    12,
+                    30
+                ]
+            }
+        },
+        {
+            "kind": "date",
+            "input": "۱۴۰۳/۰۱/۰۱",
+            "pattern": null,
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "date",
+            "input": "١٤٠٣/١/١",
+            "pattern": null,
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "date",
+            "input": "1404-12-30",
+            "pattern": null,
+            "locale": "fa-IR",
+            "error": "ParseException"
+        },
+        {
+            "kind": "date",
+            "input": "1403-13-01",
+            "pattern": null,
+            "locale": "fa-IR",
+            "error": "ParseException"
+        },
+        {
+            "kind": "date",
+            "input": "1404-12-30",
+            "pattern": null,
+            "locale": "fa-IR",
+            "error": "ParseException"
+        },
+        {
+            "kind": "date",
+            "input": "3178-01-01",
+            "pattern": null,
+            "locale": "fa-IR",
+            "error": "UnsupportedYearException"
+        },
+        {
+            "kind": "date",
+            "input": "not a date",
+            "pattern": null,
+            "locale": "fa-IR",
+            "error": "ParseException"
+        },
+        {
+            "kind": "date",
+            "input": "",
+            "pattern": null,
+            "locale": "fa-IR",
+            "error": "ParseException"
+        },
+        {
+            "kind": "dateFormat",
+            "input": "1403-01-01",
+            "pattern": "yyyy-MM-dd",
+            "locale": "en",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "dateFormat",
+            "input": "۱۴۰۳/۰۱/۰۱",
+            "pattern": "yyyy/MM/dd",
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "dateFormat",
+            "input": "چهارشنبه ۱ فروردین ۱۴۰۳",
+            "pattern": "EEEE d MMMM yyyy",
+            "locale": "fa-IR",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "dateFormat",
+            "input": "چهارشنبه ۱ حمل ۱۴۰۳",
+            "pattern": "EEEE d MMMM yyyy",
+            "locale": "fa-AF",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "dateFormat",
+            "input": "Wednesday, 1 Farvardin 1403",
+            "pattern": "EEEE, d MMMM yyyy",
+            "locale": "en",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "dateFormat",
+            "input": "Wed, 1 Far 1403",
+            "pattern": "EEE, d MMM yyyy",
+            "locale": "en",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "kind": "dateFormat",
+            "input": "پنجشنبه 1 فروردین 1403",
+            "pattern": "EEEE d MMMM yyyy",
+            "locale": "fa-IR",
+            "error": "ParseException"
+        },
+        {
+            "kind": "dateFormat",
+            "input": "1403-01-01",
+            "pattern": "yyyy/MM/dd",
+            "locale": "en",
+            "error": "ParseException"
+        },
+        {
+            "kind": "dateFormat",
+            "input": "1403-01",
+            "pattern": "yyyy-MM",
+            "locale": "en",
+            "error": "InvalidPatternException"
+        },
+        {
+            "kind": "dateFormat",
+            "input": "1403-01-01",
+            "pattern": "yy-MM-dd",
+            "locale": "en",
+            "error": "InvalidPatternException"
+        },
+        {
+            "kind": "dateFormat",
+            "input": "1403-01-01",
+            "pattern": "yyyy-MM-dd HH:mm",
+            "locale": "en",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403/1/1 12:30",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 12:30:45",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    45,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01T12:30:45.5",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    45,
+                    500000
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01T12:30:45.123456+03:30",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    45,
+                    123456
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 12:30:00 Z",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 0
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 12:30:00 +0330",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 12:30 ب.ظ",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 12:30 ق.ظ",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    0,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 01:30 PM",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    13,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 10:00",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "UTC",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    10,
+                    0,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 0
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 10:00",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Kabul",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    10,
+                    0,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 16200
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "۱۴۰۳/۰۱/۰۱ ۱۲:۳۰",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 25:00",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 12:60",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-01-01 13:00 PM",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetime",
+            "input": "1403-13-01 10:00",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetime",
+            "input": "bad",
+            "pattern": null,
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "1403-01-01 13:05:06.123 +03:30",
+            "pattern": "yyyy-MM-dd HH:mm:ss.SSS Z",
+            "locale": "en",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    13,
+                    5,
+                    6,
+                    123000
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "1403-01-01 00:00:00 +0000",
+            "pattern": "yyyy-MM-dd HH:mm:ss X",
+            "locale": "en",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 0
+            }
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "1403-01-01 10:00",
+            "pattern": "yyyy-MM-dd HH:mm",
+            "locale": "en",
+            "timezone": "UTC",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    10,
+                    0,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 0
+            }
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "چهارشنبه ۱ فروردین ۱۴۰۳ ۱۲:۳۰:۴۵ ب.ظ",
+            "pattern": "EEEE d MMMM yyyy hh:mm:ss a",
+            "locale": "fa-IR",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    45,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "Wednesday, 1 Farvardin 1403 01:30 AM",
+            "pattern": "EEEE, d MMMM yyyy hh:mm a",
+            "locale": "en",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    1,
+                    30,
+                    0,
+                    0
+                ],
+                "offsetSeconds": 12600
+            }
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "1403-01-01T12:30:45Z",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "locale": "en",
+            "timezone": "Asia/Tehran",
+            "expected": {
+                "date": [
+                    1403,
+                    1,
+                    1
+                ],
+                "time": [
+                    12,
+                    30,
+                    45,
+                    0
+                ],
+                "offsetSeconds": 0
+            }
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "1403-01-01 25:00",
+            "pattern": "yyyy-MM-dd HH:mm",
+            "locale": "en",
+            "timezone": "Asia/Tehran",
+            "error": "ParseException"
+        },
+        {
+            "kind": "datetimeFormat",
+            "input": "1403-01-01",
+            "pattern": "yyyy-MM-dd hh",
+            "locale": "en",
+            "timezone": "Asia/Tehran",
+            "error": "InvalidPatternException"
+        }
+    ]
+}

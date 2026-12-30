@@ -1,0 +1,155 @@
+{
+    "code": "fa-IR",
+    "label": "فارسی (ایران)",
+    "direction": "rtl",
+    "months": [
+        "فروردین",
+        "اردیبهشت",
+        "خرداد",
+        "تیر",
+        "مرداد",
+        "شهریور",
+        "مهر",
+        "آبان",
+        "آذر",
+        "دی",
+        "بهمن",
+        "اسفند"
+    ],
+    "monthsShort": [
+        "فروردین",
+        "اردیبهشت",
+        "خرداد",
+        "تیر",
+        "مرداد",
+        "شهریور",
+        "مهر",
+        "آبان",
+        "آذر",
+        "دی",
+        "بهمن",
+        "اسفند"
+    ],
+    "weekdays": [
+        "شنبه",
+        "یکشنبه",
+        "دوشنبه",
+        "سه‌شنبه",
+        "چهارشنبه",
+        "پنجشنبه",
+        "جمعه"
+    ],
+    "weekdaysShort": [
+        "شنبه",
+        "یکشنبه",
+        "دوشنبه",
+        "سه‌شنبه",
+        "چهارشنبه",
+        "پنجشنبه",
+        "جمعه"
+    ],
+    "weekdaysNarrow": [
+        "ش",
+        "ی",
+        "د",
+        "س",
+        "چ",
+        "پ",
+        "ج"
+    ],
+    "am": "ق.ظ",
+    "pm": "ب.ظ",
+    "digits": "persian",
+    "weekStart": "saturday",
+    "relative": {
+        "today": "امروز",
+        "yesterday": "دیروز",
+        "tomorrow": "فردا",
+        "same_day": "همین روز",
+        "same_moment": "همین لحظه",
+        "moment_past": "چند لحظه پیش",
+        "moment_future": "چند لحظه بعد",
+        "moment_absolute": {
+            "one": ":count ثانیه",
+            "other": ":count ثانیه"
+        },
+        "past": {
+            "year": {
+                "one": ":count سال پیش",
+                "other": ":count سال پیش"
+            },
+            "month": {
+                "one": ":count ماه پیش",
+                "other": ":count ماه پیش"
+            },
+            "week": {
+                "one": ":count هفته پیش",
+                "other": ":count هفته پیش"
+            },
+            "day": {
+                "one": ":count روز پیش",
+                "other": ":count روز پیش"
+            },
+            "hour": {
+                "one": ":count ساعت پیش",
+                "other": ":count ساعت پیش"
+            },
+            "minute": {
+                "one": ":count دقیقه پیش",
+                "other": ":count دقیقه پیش"
+            }
+        },
+        "future": {
+            "year": {
+                "one": ":count سال بعد",
+                "other": ":count سال بعد"
+            },
+            "month": {
+                "one": ":count ماه بعد",
+                "other": ":count ماه بعد"
+            },
+            "week": {
+                "one": ":count هفته بعد",
+                "other": ":count هفته بعد"
+            },
+            "day": {
+                "one": ":count روز بعد",
+                "other": ":count روز بعد"
+            },
+            "hour": {
+                "one": ":count ساعت بعد",
+                "other": ":count ساعت بعد"
+            },
+            "minute": {
+                "one": ":count دقیقه بعد",
+                "other": ":count دقیقه بعد"
+            }
+        },
+        "absolute": {
+            "year": {
+                "one": ":count سال",
+                "other": ":count سال"
+            },
+            "month": {
+                "one": ":count ماه",
+                "other": ":count ماه"
+            },
+            "week": {
+                "one": ":count هفته",
+                "other": ":count هفته"
+            },
+            "day": {
+                "one": ":count روز",
+                "other": ":count روز"
+            },
+            "hour": {
+                "one": ":count ساعت",
+                "other": ":count ساعت"
+            },
+            "minute": {
+                "one": ":count دقیقه",
+                "other": ":count دقیقه"
+            }
+        }
+    }
+}

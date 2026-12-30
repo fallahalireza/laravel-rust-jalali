@@ -1,0 +1,156 @@
+{
+    "version": 1,
+    "cases": [
+        {
+            "kind": "jalaliDate",
+            "args": [
+                1404,
+                12,
+                30
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "jalaliDate",
+            "args": [
+                1403,
+                7,
+                31
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "jalaliDate",
+            "args": [
+                1403,
+                13,
+                1
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "jalaliDate",
+            "args": [
+                1403,
+                1,
+                0
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "jalaliDate",
+            "args": [
+                3178,
+                1,
+                1
+            ],
+            "error": "UnsupportedYearException"
+        },
+        {
+            "kind": "jalaliDate",
+            "args": [
+                -62,
+                1,
+                1
+            ],
+            "error": "UnsupportedYearException"
+        },
+        {
+            "kind": "monthLength",
+            "args": [
+                1403,
+                13
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "isLeapYear",
+            "args": [
+                3178
+            ],
+            "error": "UnsupportedYearException"
+        },
+        {
+            "kind": "dateTime",
+            "args": [
+                1403,
+                1,
+                1,
+                24,
+                0,
+                0,
+                0
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "dateTime",
+            "args": [
+                1403,
+                1,
+                1,
+                0,
+                60,
+                0,
+                0
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "dateTime",
+            "args": [
+                1403,
+                1,
+                1,
+                0,
+                0,
+                60,
+                0
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "dateTime",
+            "args": [
+                1403,
+                1,
+                1,
+                0,
+                0,
+                0,
+                1000000
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "gregorianDate",
+            "args": [
+                2025,
+                2,
+                29
+            ],
+            "error": "InvalidDateException"
+        },
+        {
+            "kind": "locale",
+            "args": [
+                "de-DE"
+            ],
+            "error": "InvalidLocaleException"
+        },
+        {
+            "kind": "pattern",
+            "args": [
+                "yyyyy"
+            ],
+            "error": "InvalidPatternException"
+        },
+        {
+            "kind": "pattern",
+            "args": [
+                "'unterminated"
+            ],
+            "error": "InvalidPatternException"
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+{
+    "The :attribute field must be a valid Jalali date.": "مقدار :attribute باید یک تاریخ شمسی معتبر باشد.",
+    "The :attribute field must be a valid Jalali datetime.": "مقدار :attribute باید یک تاریخ و زمان شمسی معتبر باشد.",
+    "The :attribute field does not match the Jalali date format.": "مقدار :attribute با قالب تاریخ شمسی سازگار نیست."
+}

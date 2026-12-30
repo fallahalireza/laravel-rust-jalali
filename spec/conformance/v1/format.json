@@ -1,0 +1,6683 @@
+{
+    "version": 1,
+    "cases": [
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/1"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه 1 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه ۱ فروردین ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "چهارشنبه, 1 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "چ"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز چهارشنبه 1 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٠١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/1"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه 1 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه ۱ حمل ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "چهارشنبه, 1 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "چ"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز چهارشنبه 1 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٠١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/1"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Wednesday 1 Farvardin 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Wednesday ۱ Farvardin ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Wed, 1 Far 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "W"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Wednesday 1 Farvardin 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٠١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "سه‌شنبه 21 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "سه‌شنبه ۲۱ فروردین ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "سه‌شنبه, 21 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "س"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز سه‌شنبه 21 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٢١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "سه‌شنبه 21 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "سه‌شنبه ۲۱ حمل ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "سه‌شنبه, 21 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "س"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز سه‌شنبه 21 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٢١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/21"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Tuesday 21 Farvardin 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Tuesday ۲۱ Farvardin ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Tue, 21 Far 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "T"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Tuesday 21 Farvardin 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                21
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٢١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه 31 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه ۳۱ فروردین ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "جمعه, 31 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ج"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز جمعه 31 فروردین 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٣١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه 31 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه ۳۱ حمل ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "جمعه, 31 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ج"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز جمعه 31 حمل 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٣١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/01/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-01-31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/1/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Friday 31 Farvardin 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Friday ۳۱ Farvardin ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Fri, 31 Far 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "F"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Friday 31 Farvardin 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                1,
+                31
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠١/٣١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/06/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-06-31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/6/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه 31 شهریور 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه ۳۱ شهریور ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "شنبه, 31 شهریور 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ش"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز شنبه 31 شهریور 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠٦/٣١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/06/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-06-31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/6/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه 31 سنبله 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه ۳۱ سنبله ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "شنبه, 31 سنبله 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ش"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز شنبه 31 سنبله 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠٦/٣١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/06/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-06-31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/6/31"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Saturday 31 Shahrivar 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Saturday ۳۱ Shahrivar ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Sat, 31 Sha 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "S"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Saturday 31 Shahrivar 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                6,
+                31
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠٦/٣١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/07/15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-07-15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/7/15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "یکشنبه 15 مهر 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "یکشنبه ۱۵ مهر ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "یکشنبه, 15 مهر 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ی"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز یکشنبه 15 مهر 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠٧/١٥"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/07/15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-07-15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/7/15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "یکشنبه 15 میزان 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "یکشنبه ۱۵ میزان ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "یکشنبه, 15 میزان 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ی"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز یکشنبه 15 میزان 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠٧/١٥"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/07/15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-07-15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/7/15"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Sunday 15 Mehr 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Sunday ۱۵ Mehr ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Sun, 15 Meh 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "S"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Sunday 15 Mehr 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/٠٧/١٥"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-12-29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه 29 اسفند 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه ۲۹ اسفند ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "چهارشنبه, 29 اسفند 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "چ"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز چهارشنبه 29 اسفند 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/١٢/٢٩"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-12-29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه 29 حوت 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "چهارشنبه ۲۹ حوت ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "چهارشنبه, 29 حوت 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "چ"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز چهارشنبه 29 حوت 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/١٢/٢٩"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-12-29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Wednesday 29 Esfand 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Wednesday ۲۹ Esfand ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Wed, 29 Esf 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "W"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Wednesday 29 Esfand 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/١٢/٢٩"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-12-30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "پنجشنبه 30 اسفند 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "پنجشنبه ۳۰ اسفند ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "پنجشنبه, 30 اسفند 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "پ"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز پنجشنبه 30 اسفند 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/١٢/٣٠"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-12-30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "پنجشنبه 30 حوت 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "پنجشنبه ۳۰ حوت ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "پنجشنبه, 30 حوت 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "پ"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز پنجشنبه 30 حوت 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/١٢/٣٠"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1403/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1403-12-30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1403/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "03"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Thursday 30 Esfand 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Thursday ۳۰ Esfand ۱۴۰۳"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Thu, 30 Esf 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "T"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Thursday 30 Esfand 1403"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1403,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٣/١٢/٣٠"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1404/01/01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1404-01-01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1404/1/1"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "04"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه 1 فروردین 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه ۱ فروردین ۱۴۰۴"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "جمعه, 1 فروردین 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ج"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز جمعه 1 فروردین 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٤/٠١/٠١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1404/01/01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1404-01-01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1404/1/1"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "04"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه 1 حمل 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه ۱ حمل ۱۴۰۴"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "جمعه, 1 حمل 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ج"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز جمعه 1 حمل 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٤/٠١/٠١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1404/01/01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1404-01-01"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1404/1/1"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "04"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Friday 1 Farvardin 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Friday ۱ Farvardin ۱۴۰۴"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Fri, 1 Far 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "F"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Friday 1 Farvardin 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                1,
+                1
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٤/٠١/٠١"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1404/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1404-12-29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1404/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "04"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه 29 اسفند 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه ۲۹ اسفند ۱۴۰۴"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "جمعه, 29 اسفند 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ج"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز جمعه 29 اسفند 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٤/١٢/٢٩"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1404/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1404-12-29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1404/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "04"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه 29 حوت 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "جمعه ۲۹ حوت ۱۴۰۴"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "جمعه, 29 حوت 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ج"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز جمعه 29 حوت 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٤/١٢/٢٩"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1404/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1404-12-29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1404/12/29"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "04"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Friday 29 Esfand 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Friday ۲۹ Esfand ۱۴۰۴"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Fri, 29 Esf 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "F"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Friday 29 Esfand 1404"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1404,
+                12,
+                29
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٤٠٤/١٢/٢٩"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1399/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1399-12-30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1399/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "99"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه 30 اسفند 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه ۳۰ اسفند ۱۳۹۹"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "شنبه, 30 اسفند 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ش"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز شنبه 30 اسفند 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-IR",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٣٩٩/١٢/٣٠"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1399/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1399-12-30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1399/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "99"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه 30 حوت 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "شنبه ۳۰ حوت ۱۳۹۹"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "شنبه, 30 حوت 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "ش"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز شنبه 30 حوت 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "fa-AF",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٣٩٩/١٢/٣٠"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd",
+            "expected": "1399/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd",
+            "expected": "1399-12-30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "y/M/d",
+            "expected": "1399/12/30"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yy",
+            "expected": "99"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Saturday 30 Esfand 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy",
+            "expected": "Saturday ۳۰ Esfand ۱۳۹۹"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "EEE, d MMM yyyy",
+            "expected": "Sat, 30 Esf 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "E",
+            "expected": "S"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "'روز' EEEE d MMMM yyyy",
+            "expected": "روز Saturday 30 Esfand 1399"
+        },
+        {
+            "kind": "date",
+            "date": [
+                1399,
+                12,
+                30
+            ],
+            "locale": "en",
+            "digits": "arabic",
+            "pattern": "yyyy/MM/dd",
+            "expected": "١٣٩٩/١٢/٣٠"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 00:05"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 00:05:09"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "00:05:09.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "00:05:09.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "12:05 ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۲:۰۵ ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 00:05:09 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T00:05:09+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ فروردین ۱۴۰۳ ۰۰:۰۵"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 00:05"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 00:05:09"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "00:05:09.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "00:05:09.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "12:05 ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۲:۰۵ ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 00:05:09 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T00:05:09+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ حمل ۱۴۰۳ ۰۰:۰۵"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 00:05"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 00:05:09"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "00:05:09.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "00:05:09.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "12:05 AM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۲:۰۵ AM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 00:05:09 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T00:05:09+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                0,
+                5,
+                9,
+                0
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "Wednesday ۱ Farvardin ۱۴۰۳ ۰۰:۰۵"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 12:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 12:30:45"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "12:30:45.123"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "12:30:45.123456"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "12:30 ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۲:۳۰ ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 12:30:45 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T12:30:45+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ فروردین ۱۴۰۳ ۱۲:۳۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 12:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 12:30:45"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "12:30:45.123"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "12:30:45.123456"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "12:30 ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۲:۳۰ ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 12:30:45 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T12:30:45+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ حمل ۱۴۰۳ ۱۲:۳۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 12:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 12:30:45"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "12:30:45.123"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "12:30:45.123456"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "12:30 PM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۲:۳۰ PM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 12:30:45 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T12:30:45+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                12,
+                30,
+                45,
+                123456
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "Wednesday ۱ Farvardin ۱۴۰۳ ۱۲:۳۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 13:05"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 13:05:06"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "13:05:06.005"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "13:05:06.005000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "01:05 ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۰۱:۰۵ ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 13:05:06 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T13:05:06+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ فروردین ۱۴۰۳ ۱۳:۰۵"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 13:05"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 13:05:06"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "13:05:06.005"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "13:05:06.005000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "01:05 ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۰۱:۰۵ ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 13:05:06 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T13:05:06+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ حمل ۱۴۰۳ ۱۳:۰۵"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 13:05"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 13:05:06"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "13:05:06.005"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "13:05:06.005000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "01:05 PM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۰۱:۰۵ PM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 13:05:06 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T13:05:06+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                13,
+                5,
+                6,
+                5000
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "Wednesday ۱ Farvardin ۱۴۰۳ ۱۳:۰۵"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 23:59"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 23:59:59"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "23:59:59.999"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "23:59:59.999999"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "11:59 ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۱:۵۹ ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 23:59:59 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T23:59:59+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ فروردین ۱۴۰۳ ۲۳:۵۹"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 23:59"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 23:59:59"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "23:59:59.999"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "23:59:59.999999"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "11:59 ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۱:۵۹ ب.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 23:59:59 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T23:59:59+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ حمل ۱۴۰۳ ۲۳:۵۹"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 23:59"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 23:59:59"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "23:59:59.999"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "23:59:59.999999"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "11:59 PM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۱:۵۹ PM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 23:59:59 +03:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T23:59:59+0330"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                23,
+                59,
+                59,
+                999999
+            ],
+            "timezone": "Asia/Tehran",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "Wednesday ۱ Farvardin ۱۴۰۳ ۲۳:۵۹"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/07/15 09:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-07-15 09:00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "09:00:00.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "09:00:00.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "09:00 ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۰۹:۰۰ ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-07-15 09:00:00 +00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-07-15T09:00:00Z"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "یکشنبه ۱۵ مهر ۱۴۰۳ ۰۹:۰۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/07/15 09:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-07-15 09:00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "09:00:00.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "09:00:00.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "09:00 ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۰۹:۰۰ ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-07-15 09:00:00 +00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-07-15T09:00:00Z"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "یکشنبه ۱۵ میزان ۱۴۰۳ ۰۹:۰۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/07/15 09:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-07-15 09:00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "09:00:00.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "09:00:00.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "09:00 AM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۰۹:۰۰ AM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-07-15 09:00:00 +00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-07-15T09:00:00Z"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                7,
+                15
+            ],
+            "time": [
+                9,
+                0,
+                0,
+                0
+            ],
+            "timezone": "UTC",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "Sunday ۱۵ Mehr ۱۴۰۳ ۰۹:۰۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 10:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 10:00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "10:00:00.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "10:00:00.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "10:00 ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۰:۰۰ ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 10:00:00 +04:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T10:00:00+0430"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-IR",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ فروردین ۱۴۰۳ ۱۰:۰۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 10:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 10:00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "10:00:00.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "10:00:00.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "10:00 ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۰:۰۰ ق.ظ"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 10:00:00 +04:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T10:00:00+0430"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "fa-AF",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "چهارشنبه ۱ حمل ۱۴۰۳ ۱۰:۰۰"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy/MM/dd HH:mm",
+            "expected": "1403/01/01 10:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss",
+            "expected": "1403-01-01 10:00:00"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSS",
+            "expected": "10:00:00.000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "HH:mm:ss.SSSSSS",
+            "expected": "10:00:00.000000"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "hh:mm a",
+            "expected": "10:00 AM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "hh:mm a",
+            "expected": "۱۰:۰۰ AM"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd HH:mm:ss Z",
+            "expected": "1403-01-01 10:00:00 +04:30"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "latin",
+            "pattern": "yyyy-MM-dd'T'HH:mm:ssX",
+            "expected": "1403-01-01T10:00:00+0430"
+        },
+        {
+            "kind": "datetime",
+            "date": [
+                1403,
+                1,
+                1
+            ],
+            "time": [
+                10,
+                0,
+                0,
+                0
+            ],
+            "timezone": "+04:30",
+            "locale": "en",
+            "digits": "persian",
+            "pattern": "EEEE d MMMM yyyy HH:mm",
+            "expected": "Wednesday ۱ Farvardin ۱۴۰۳ ۱۰:۰۰"
+        }
+    ]
+}

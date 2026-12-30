@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "errors": [
+        {
+            "code": "InvalidDateException",
+            "description": "The supplied date or time components do not form a valid Jalali/Gregorian date or time."
+        },
+        {
+            "code": "UnsupportedYearException",
+            "description": "The Jalali year is outside the supported range -61..3177."
+        },
+        {
+            "code": "ParseException",
+            "description": "The input string could not be parsed with the requested format."
+        },
+        {
+            "code": "InvalidPatternException",
+            "description": "The format pattern is malformed or uses an unsupported token."
+        },
+        {
+            "code": "InvalidLocaleException",
+            "description": "The requested locale code is not supported."
+        }
+    ]
+}

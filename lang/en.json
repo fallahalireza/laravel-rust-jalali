@@ -1,0 +1,5 @@
+{
+    "The :attribute field must be a valid Jalali date.": "The :attribute field must be a valid Jalali date.",
+    "The :attribute field must be a valid Jalali datetime.": "The :attribute field must be a valid Jalali datetime.",
+    "The :attribute field does not match the Jalali date format.": "The :attribute field does not match the Jalali date format."
+}

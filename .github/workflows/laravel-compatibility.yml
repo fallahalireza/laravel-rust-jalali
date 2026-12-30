@@ -1,0 +1,22 @@
+name: Laravel compatibility
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  latest-laravel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: '1.99.0'
+      - name: Update to the latest compatible laravel-rust
+        run: cargo update -p laravel-rust
+      - name: Tests
+        run: cargo test
